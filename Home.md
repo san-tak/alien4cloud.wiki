@@ -4,11 +4,11 @@
 
 ## Add/Change files
 * Add
- * alien4cloud-ui/src/main/webapp/data/languages/locale-ja-jp.json
- * alien4cloud-ui/src/main/webapp/images/flags/flags_iso/24/ja-jp.png
+ * [alien4cloud-ui/src/main/webapp/data/languages/locale-ja-jp.json](https://github.com/san-tak/alien4cloud/blob/features/locale-ja-jp/alien4cloud-ui/src/main/webapp/data/languages/locale-ja-jp.json)
+ * [alien4cloud-ui/src/main/webapp/images/flags/flags_iso/24/ja-jp.png](https://github.com/san-tak/alien4cloud/blob/features/locale-ja-jp/alien4cloud-ui/src/main/webapp/images/flags/flags_iso/24/ja-jp.png)
 * Change
- * alien4cloud-ui/src/main/webapp/styles/lang.scss
- * alien4cloud-ui/src/main/webapp/views/authentication/navbar.html
+ * [alien4cloud-ui/src/main/webapp/styles/lang.scss](https://github.com/san-tak/alien4cloud/blob/features/locale-ja-jp/alien4cloud-ui/src/main/webapp/styles/lang.scss)
+ * [alien4cloud-ui/src/main/webapp/views/authentication/navbar.html](https://github.com/san-tak/alien4cloud/blob/features/locale-ja-jp/alien4cloud-ui/src/main/webapp/views/authentication/navbar.html)
 
 ## Task lists
 ### Localizing work
