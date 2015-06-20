@@ -12,13 +12,13 @@
 
 ## Task lists
 ### Localizing work
-- [ ] translation: ../ui/src/main/webapp/data/languages/locale-ja-jp.json
-- [x] make BMP: ..ui/src/main/webapp/images/flags/flags_iso/24/ja-jp.png
-- [x] modify: ..ui/src/main/webapp/styles/lang.scss
-- [x] modify: ..ui/src/main/webapp/views/authentication/navbar.html
+- [ ] #1 translation: ../ui/src/main/webapp/data/languages/locale-ja-jp.json
+- [x] #2 make BMP: ..ui/src/main/webapp/images/flags/flags_iso/24/ja-jp.png
+- [x] #3 modify: ..ui/src/main/webapp/styles/lang.scss
+- [x] #4 modify: ..ui/src/main/webapp/views/authentication/navbar.html
 
 ### review
-- [ ] Reviewed by my colleagues
+- [ ] #5 Reviewed by my colleagues
 
 ### build & test
 - [ ] Sync upstream
