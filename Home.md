@@ -24,7 +24,7 @@
 - [ ] Sync upstream
 - [ ] ja-jp mode test
 
-### ToBe
+### T.B.D.
 - [ ] Translation of Guides (..ui\src\main\webapp\data\guides)
 
 ## Refs, Translation rule:
