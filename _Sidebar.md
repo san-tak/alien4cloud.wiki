@@ -1,4 +1,4 @@
-* [HOME](https://github.com/san-tak/sidebar/wiki)
+* [HOME](https://github.com/san-tak/)
 
 ## LINK
 ### TOSCA
