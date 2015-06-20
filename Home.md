@@ -12,13 +12,13 @@
 
 ## Task lists
 ### Localizing work
-- [ ] #1 translation: ../ui/src/main/webapp/data/languages/locale-ja-jp.json
-- [x] #2 make BMP: ..ui/src/main/webapp/images/flags/flags_iso/24/ja-jp.png
-- [x] #3 modify: ..ui/src/main/webapp/styles/lang.scss
-- [x] #4 modify: ..ui/src/main/webapp/views/authentication/navbar.html
+- [ ] [translation](https://github.com/san-tak/alien4cloud/issues/1): ../ui/src/main/webapp/data/languages/locale-ja-jp.json
+- [x] [create flag image](https://github.com/san-tak/alien4cloud/issues/2): ..ui/src/main/webapp/images/flags/flags_iso/24/ja-jp.png
+- [x] [modify](https://github.com/san-tak/alien4cloud/issues/3): ..ui/src/main/webapp/styles/lang.scss
+- [x] [modify](https://github.com/san-tak/alien4cloud/issues/4): ..ui/src/main/webapp/views/authentication/navbar.html
 
 ### review
-- [ ] #5 Reviewed by my colleagues
+- [ ] [Reviewed by my colleagues](https://github.com/san-tak/alien4cloud/issues/5)
 
 ### build & test
 - [ ] Sync upstream
