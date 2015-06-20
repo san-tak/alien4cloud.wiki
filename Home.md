@@ -10,6 +10,20 @@
  * alien4cloud-ui/src/main/webapp/styles/lang.scss
  * alien4cloud-ui/src/main/webapp/views/authentication/navbar.html
 
+## Task lists
+### Localizing work
+- [ ] translation: ../ui/src/main/webapp/data/languages/locale-ja-jp.json
+- [x] make BMP: ..ui/src/main/webapp/images/flags/flags_iso/24/ja-jp.png
+- [x] modify: ..ui/src/main/webapp/styles/lang.scss
+- [x] modify: ..ui/src/main/webapp/views/authentication/navbar.html
+
+### review
+- [ ] Reviewed by my colleagues
+
+### build & test
+- [ ] Sync upstream
+- [ ] ja-jp mode test
+
 ## Refs, Translation rule:
 * http://www.microsoft.com/Language/en-US/Search.aspx
 * http://wiki.eclipse.org/%E7%BF%BB%E8%A8%B3%E3%83%AB%E3%83%BC%E3%83%AB
