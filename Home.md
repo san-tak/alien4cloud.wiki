@@ -24,6 +24,9 @@
 - [ ] Sync upstream
 - [ ] ja-jp mode test
 
+### ToBe
+- [ ] Translation of Guides (..ui\src\main\webapp\data\guides)
+
 ## Refs, Translation rule:
 * http://www.microsoft.com/Language/en-US/Search.aspx
 * http://wiki.eclipse.org/%E7%BF%BB%E8%A8%B3%E3%83%AB%E3%83%BC%E3%83%AB
