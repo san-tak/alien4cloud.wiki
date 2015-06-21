@@ -1,3 +1,3 @@
 # Our feature plans
 * [[Japanese Translation of a4c]]
-* [[Collaboration Heat-Translation]]
+* [[Collaboration Heat-Translator]]
