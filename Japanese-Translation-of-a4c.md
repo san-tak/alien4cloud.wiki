@@ -1,6 +1,7 @@
 # Japanese Translation of a4c
 ## About
-* Branches -> [features/locale-ja-jp](https://github.com/san-tak/alien4cloud/tree/features/locale-ja-jp)
+* This feature is Japanese translate A4C.
+ * Branches -> [features/locale-ja-jp](https://github.com/san-tak/alien4cloud/tree/features/locale-ja-jp)
 
 ## Add/Change files
 * Add
