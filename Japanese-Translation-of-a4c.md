@@ -13,20 +13,18 @@
 
 ## Task lists
 ### Localizing work
-- [ ] [translation](https://github.com/san-tak/alien4cloud/issues/1): ../ui/src/main/webapp/data/languages/locale-ja-jp.json
+- [x] [translation](https://github.com/san-tak/alien4cloud/issues/1): ../ui/src/main/webapp/data/languages/locale-ja-jp.json
 - [x] [create flag image](https://github.com/san-tak/alien4cloud/issues/2): ..ui/src/main/webapp/images/flags/flags_iso/24/ja-jp.png
 - [x] [modify](https://github.com/san-tak/alien4cloud/issues/3): ..ui/src/main/webapp/styles/lang.scss
 - [x] [modify](https://github.com/san-tak/alien4cloud/issues/4): ..ui/src/main/webapp/views/authentication/navbar.html
+- [ ] Translation of Tour Guides (..ui\src\main\webapp\data\guides)
 
 ### review
 - [ ] [Reviewed by my colleagues](https://github.com/san-tak/alien4cloud/issues/5)
 
 ### build & test
-- [ ] Sync upstream
+- [x] Sync upstream
 - [ ] ja-jp mode test
-
-### T.B.D.
-- [ ] Translation of Guides (..ui\src\main\webapp\data\guides)
 
 ## Refs, Translation rule:
 * http://www.microsoft.com/Language/en-US/Search.aspx
