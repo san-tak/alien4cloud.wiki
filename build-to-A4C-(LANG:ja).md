@@ -49,14 +49,13 @@ export PATH=$M3:$PATH
 
 `$ mvn --version`
 
-* 参考URL http://weblabo.oscasierra.net/install-maven-32-redhat/
+* 以上、参考URL http://weblabo.oscasierra.net/install-maven-32-redhat/
 
 ### Ruby, Python
 * Ruby のインストール
 ```
 yum install ruby
 yum install ruby-devel
-
 ```
 * Python はデフォルトで入っているものを使う
 ```
