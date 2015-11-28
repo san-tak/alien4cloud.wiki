@@ -11,13 +11,17 @@ This page is Japanese language.
  * bower
  * grunt
  * compass
+
 # Linux
 ## CentOS 6
-### この手順を行ったOSのバージョン情報、OSはアップデートしておく。
-* 以降の作業は断りがない限り、管理者権限で行うこと。
+* この手順を行ったOSのバージョン情報
 ```
 $ uname -r
 2.6.32-573.8.1.el6.x86_64
+```
+* OSはアップデートしておく。
+* 以降の作業は断りがない限り、管理者権限で行うこと。
+```
 $ yum update
 ```
 ### JDK7のインストール
@@ -29,7 +33,7 @@ $ yum install java-1.7.0-openjdk-devel
 ```
 $ wget http://ftp.meisei-u.ac.jp/mirror/apache/dist/maven/maven-3/3.3.9/binaries/apache-maven-3.3.9-bin.tar.gz
 ```
-* インストール(tar の展開)
+* インストール(/opt配下にて、tar の展開)
 ```
 $ cd /opt/
 $ tar xzvf ~/apache-maven-3.3.9-bin.tar.gz
