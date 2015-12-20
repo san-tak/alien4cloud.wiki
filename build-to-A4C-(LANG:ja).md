@@ -89,7 +89,7 @@ $ cd alien4cloud
 $ mvn clean install -Dmaven.wagon.http.ssl.insecure=true -Dmaven.wagon.http.ssl.allowall=true
 ``` 
 
-[[if build error]]
+TIPS[[if build error]]
 
 ## Run
 ```
