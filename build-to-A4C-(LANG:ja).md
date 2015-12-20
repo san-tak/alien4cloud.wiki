@@ -86,8 +86,11 @@ $ npm install grunt-contrib-compass --save-dev
 ```
 $ git clone https://github.com/san-tak/alien4cloud.git
 $ cd alien4cloud
-$ mvn clean package
+$ mvn clean install -Dmaven.wagon.http.ssl.insecure=true -Dmaven.wagon.http.ssl.allowall=true
 ``` 
+
+[[if build error]]
+
 ## Run
 ```
 $ cd alien4cloud-ui/target/
